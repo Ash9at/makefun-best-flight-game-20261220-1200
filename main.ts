@@ -1,3 +1,5 @@
+// BALLAST — the only way up is to let go: a balloon courier drops sandbags to climb,
+// rides three wind roads by altitude, and grades every delivery it lands.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
